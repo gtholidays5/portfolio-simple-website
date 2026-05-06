@@ -1,0 +1,75 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contact-section">
+
+    <h2>Contact Me</h2>
+
+    <form class="contact-form" id="contactForm">
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <button type="submit">Send Message</button>
+        <a href="index.html" style="text-align: center; margin-top: 10px; color: #4f46e5; font-size: 14px;">Back to Home</a>
+
+        <p id="msg"></p>
+
+
+    </form>
+    </div>
+    <script>
+
+const form = document.getElementById("contactForm");
+const msg = document.getElementById("msg");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault(); // stop page reload
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+
+    // reset message
+    msg.style.color = "red";
+
+    // validation
+    if (name === "" || email === "") {
+        msg.textContent = "⚠️ Please fill all fields";
+        return;
+    }
+
+    if (!email.includes("@")) {
+        msg.textContent = "⚠️ Please enter a valid email";
+        return;
+    }
+
+    // success
+    msg.style.color = "green";
+    msg.textContent = "✅ Message sent successfully!";
+
+    // clear form
+    form.reset();
+
+    // auto hide message after 3 sec
+    setTimeout(() => {
+        msg.textContent = "";
+    }, 3000);
+
+});
+
+</script>
+
+
+</body>
+</html>

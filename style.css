@@ -1,0 +1,297 @@
+<style>
+
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #eef2ff, #fdf2f8);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #4f46e5, #ec4899);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* typing effect */
+.typing {
+    margin-top: 10px;
+    color: #6b7280;
+    font-size: 1.2rem;
+    border-right: 2px solid #4f46e5;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 3s steps(30), blink 0.6s infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 260px }
+}
+
+@keyframes blink {
+    50% { border-color: transparent }
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #4f46e5, #ec4899);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(236,72,153,0.3);
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+/* underline animation */
+h2::after {
+    content: "";
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #4f46e5, #ec4899);
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+.card:hover h2::after {
+    width: 60px;
+}
+
+/* ===== PROJECT BOX ===== */
+.project {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f9fafc;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.03);
+    background: linear-gradient(120deg, #eef2ff, #fdf2f8);
+}
+
+/* ===== LIST ===== */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(8px);
+    color: #ec4899;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ec4899;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #9ca3af;
+}
+
+/* ===== SCROLL ANIMATION ===== */
+.card {
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
+
+<!--contact mee--!>
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #eef2ff, #fdf2f8);
+}
+
+/* ===== CONTAINER ===== */
+.contact-section {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    animation: fadeUp 0.8s ease;
+    transition: 0.3s;
+}
+
+/* hover glow */
+.contact-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(236,72,153,0.15);
+}
+
+/* ===== TITLE ===== */
+.contact-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    background: linear-gradient(90deg, #4f46e5, #ec4899);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== LABEL ===== */
+.contact-form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #374151;
+    font-weight: 500;
+}
+
+/* ===== INPUTS ===== */
+.contact-form input {
+    padding: 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+/* input focus animation */
+.contact-form input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 8px rgba(79,70,229,0.3);
+    transform: scale(1.02);
+}
+
+/* ===== BUTTON ===== */
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #4f46e5, #ec4899);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* button hover animation */
+.contact-form button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 20px rgba(236,72,153,0.3);
+}
+
+/* button click effect */
+.contact-form button:active {
+    transform: scale(0.98);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    .contact-section {
+        margin: 40px 20px;
+    }
+}
+#msg {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: center;
+    animation: fadeUp 0.5s ease;
+}
+
+
